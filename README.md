@@ -1,93 +1,173 @@
-# Hi, I'm Sam Jebaraj 👋
+<h1 align="center">Hi 👋, I'm Sam Jebaraj S</h1>
+<h3 align="center">MCA Student | Aspiring Game Developer | Python Developer | Web Developer</h3>
 
-🎓 MCA Student at Mepco Schlenk Engineering College
-
-💻 Aspiring Game Developer | Python Developer | Web Developer
-
-🚀 Passionate about building software solutions, web applications, and exploring game development.
+<p align="center">
+  Passionate about Software Development, Game Development, and Modern Web Technologies.
+</p>
 
 ---
 
 ## 👨‍💻 About Me
 
-* 🎓 Pursuing Master of Computer Applications (MCA)
-* 🌱 Currently learning Game Development and Advanced Web Technologies
-* 💡 Interested in Software Development, Web Development, and AI Tools
-* 🎯 Goal: Become a Professional Game Developer
-* 📍 Sivakasi, Tamil Nadu, India
+🎓 Currently pursuing Master of Computer Applications (MCA) at Mepco Schlenk Engineering College.
+
+🎓 Completed Bachelor of Science in Computer Science from St. Xavier's College, Palayamkottai.
+
+💡 Passionate about building innovative software solutions, developing web applications, and exploring game development technologies.
+
+🌱 Currently improving my skills in Python, Full Stack Development, Data Structures, and Game Development.
+
+🎯 Career Goal: To become a skilled Software Developer and Game Developer capable of building impactful digital solutions.
 
 ---
 
 ## 🛠️ Tech Stack
 
 ### Programming Languages
-
-* Python
-* PHP
-* JavaScript
+- Python
+- PHP
+- JavaScript
+- SQL
 
 ### Web Technologies
-
-* HTML
-* CSS
-* Bootstrap
+- HTML5
+- CSS3
+- JavaScript
+- PHP
 
 ### Database
+- MySQL
 
-* MySQL
-* SQL
-
-### Tools
-
-* Git
-* GitHub
-* VS Code
-
----
-
-## 🚀 Projects
-
-### Smart Certificate System
-
-A web-based certificate management platform that enables users to apply for and manage certificates digitally.
-
-**Technologies:** PHP, MySQL, HTML, CSS, JavaScript
-
-### College Enquiry Portal
-
-Developed during internship at IT Links, Tirunelveli. Helps manage and process student enquiries efficiently.
-
-**Technologies:** PHP, MySQL, HTML, CSS, JavaScript
+### Tools & Platforms
+- Git
+- GitHub
+- Visual Studio Code
+- XAMPP
+- Windows
 
 ---
 
-## 💼 Experience
+## 💼 Internship Experience
 
-### Web Development Intern – IT Links, Tirunelveli
+### Web Development Intern | ITLinks, Tirunelveli
 
-* Worked on web application development
-* Contributed to College Enquiry Portal
-* Gained practical experience in PHP and MySQL
-* Collaborated with developers on real-world projects
+📅 May 2025 – June 2025
+
+#### Responsibilities
+- Developed web-based applications using PHP and MySQL.
+- Worked on frontend development using HTML, CSS, and JavaScript.
+- Participated in database design and management.
+- Improved application functionality and user experience.
+- Collaborated on real-world software development projects.
+
+#### Key Achievement
+Successfully contributed to the development of a College Enquiry Portal during the internship period.
 
 ---
 
-## 📈 Current Focus
+## 🚀 Featured Projects
 
-* Game Development
-* Python Programming
-* Web Application Development
-* Open Source Learning
+### 📜 Smart Certificate System
+
+A web-based certificate management platform that enables citizens to apply for and manage government-related certificates digitally.
+
+#### Features
+- Online Certificate Application
+- User Authentication
+- Application Tracking
+- Admin Dashboard
+- Database Management
+
+#### Technologies Used
+- HTML
+- CSS
+- JavaScript
+- PHP
+- MySQL
+
+---
+
+### 🎓 College Enquiry Portal
+
+A portal designed to simplify student enquiries and streamline communication between students and institutions.
+
+#### Features
+- Student Enquiry Submission
+- Admin Management Panel
+- Database Integration
+- Responsive User Interface
+
+#### Technologies Used
+- PHP
+- MySQL
+- HTML
+- CSS
+- JavaScript
+
+---
+
+## 🎯 Current Focus
+
+- 🎮 Game Development
+- 🐍 Python Programming
+- 🌐 Full Stack Web Development
+- 📚 Data Structures & Algorithms
+- 🚀 Open Source Learning
+
+---
+
+## 🏆 Academic Journey
+
+| Qualification | Institution |
+|--------------|-------------|
+| MCA | Mepco Schlenk Engineering College |
+| B.Sc Computer Science | St. Xavier's College, Palayamkottai |
+| HSC | K.M.K.A Matriculation Higher Secondary School |
+| SSLC | K.M.K.A Matriculation Higher Secondary School |
+
+---
+
+## 📈 2026 Goals
+
+- Build Multiple Real-World Projects
+- Learn Unity Game Development
+- Strengthen Python Development Skills
+- Master Full Stack Development
+- Contribute to Open Source Projects
+- Improve Problem Solving and DSA Skills
+
+---
+
+## 🤝 Soft Skills
+
+- Team Collaboration
+- Problem Solving
+- Communication
+- Leadership
+- Adaptability
+- Continuous Learning
 
 ---
 
 ## 📫 Connect With Me
 
-* LinkedIn: [www.linkedin.com/in/sam-jebaraj-s-6273781b1](http://www.linkedin.com/in/sam-jebaraj-s-6273781b1)
-* GitHub: https://github.com/samzz37
+💼 LinkedIn  
+www.linkedin.com/in/sam-jebaraj-s-6273781b1
 
-## 📊 GitHub Stats
+🐙 GitHub  
+https://github.com/samzz37
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=samzz37&show_icons=true&theme=tokyonight)
+📧 Email  
+samjebaraj2412@gmail.com
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=samzz37&layout=compact&theme=tokyonight)
+---
+
+## ⚡ Fun Fact
+
+I enjoy transforming ideas into software solutions and continuously learning new technologies that help me grow as a developer.
+
+---
+
+<p align="center">
+⭐ Always Learning • Building • Improving ⭐
+</p>
