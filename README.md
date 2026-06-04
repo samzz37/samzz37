@@ -86,8 +86,8 @@ Developed during internship at IT Links, Tirunelveli. Helps manage and process s
 * LinkedIn: [www.linkedin.com/in/sam-jebaraj-s-6273781b1](http://www.linkedin.com/in/sam-jebaraj-s-6273781b1)
 * GitHub: https://github.com/samzz37
 
-* ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=samzz37&show_icons=true&theme=tokyonight)
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=samzz37&show_icons=true&theme=tokyonight)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=samzz37&layout=compact&theme=tokyonight)
-
-⭐ Always learning, building, and improving.
