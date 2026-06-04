@@ -91,9 +91,3 @@ Developed during internship at IT Links, Tirunelveli. Helps manage and process s
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=samzz37&show_icons=true&theme=tokyonight)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=samzz37&layout=compact&theme=tokyonight)
-
-## 📊 GitHub Stats
-
-<img src="https://github-readme-stats.vercel.app/api?username=samzz37&show_icons=true&theme=tokyonight" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=samzz37&layout=compact&theme=tokyonight" />
