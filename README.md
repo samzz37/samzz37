@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Sam Jebaraj 👋
 
-<!--
-**samzz37/samzz37** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA Student
 
-Here are some ideas to get you started:
+💻 Aspiring Game Developer | Python Developer | Web Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Passionate about Software Development, Game Development and Web Technologies.
+
+## Skills
+- Python
+- PHP
+- MySQL
+- HTML
+- CSS
+- JavaScript
+
+## Projects
+- Smart Certificate System
+- College Enquiry Portal
+
+## Connect With Me
+- LinkedIn
+- GitHub
